@@ -56,6 +56,8 @@ If these tools save you tokens or catch your bugs: [Sponsor TheColliery](https:/
 
 If you'd like to back my own work, the design-datum articles and my fixes to other projects such as Win11Debloat and move-test-gen: [Sponsor HetCreep](https://github.com/sponsors/HetCreep).
 
+I use [CodeRabbit](https://coderabbit.link/het-creep) to review pull requests on the TheColliery tools and the design-datum standards. That is a referral link: if you sign up through it, I may earn a reward.
+
 Tool questions: [info@thecolliery.org](mailto:info@thecolliery.org) · Kolwen and partnerships: [info@kolwen.com](mailto:info@kolwen.com)
 
 Follow along: [X](https://x.com/HetCreep) · [YouTube](https://www.youtube.com/@HetCreep)
